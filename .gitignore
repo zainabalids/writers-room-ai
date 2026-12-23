@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Local data and vector database
+data/raw/
+data/chroma_db/
+*.sqlite3
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Development and exploratory files
+evaluation/
+notebooks/langgraph_basics.py
+notebooks/test_agent_retrieval.py
+notebooks/test_rag_ubuntu.py
+notebooks/test_retrieval.py
+src/test_loader.py
