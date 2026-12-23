@@ -55,7 +55,7 @@ The current collection includes:
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/writers-room-ai.git
+git clone https://github.com/zainabalids/writers-room-ai.git
 cd writers-room-ai
 ```
 
